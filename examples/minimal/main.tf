@@ -1,6 +1,6 @@
 # The smallest correct call: every secure default applies. A consumer sources the module by tag:
 #   source  = "CatylAI/gcs-bucket/google"
-#   version = "0.2.1"
+#   version = "0.3.0"
 module "bucket" {
   source = "../.."
 
